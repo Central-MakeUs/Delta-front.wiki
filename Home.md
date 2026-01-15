@@ -1,4 +1,4 @@
-# 세모 <img src="https://github.com/user-attachments/assets/3b5db467-92c2-4c91-ad60-ef4d4399a9be" width="110" align="left" />
+# 세모 <img src="https://github.com/user-attachments/assets/5b44b7ae-e23b-4e6f-a965-d8d8f896aa87" width="115" align="left" />
 
 나만의 수학 오답노트
 
