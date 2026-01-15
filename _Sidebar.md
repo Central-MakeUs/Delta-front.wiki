@@ -1,28 +1,42 @@
-### 시작하기
-- [[Home]]
-- [[Onboarding]]
-- [[Environment]]
-- [[Scripts]]
+# 🧭 Navigation
 
-### 프로젝트 구조
-- [[Architecture]]
-- [[Routing]]
-- [[State & Data Fetching]]
+---
 
-### UI/디자인 시스템
-- [[Design System]]
-- [[Vanilla Extract Guide]]
-- [[Component Conventions]]
-- [[Storybook]]
+## 🏁 시작하기
+- 🏠 [[Home]]
+- 🚀 [[Onboarding]]
+- 🔐 [[Environment]]
+- 🧰 [[Scripts]]
 
-### 기능/도메인
-- [[Auth (Kakao)]]
-- [[Wrong Note]]
-- [[Graph & Analytics]]
+---
 
-### 운영
-- [[CI/CD]]
-- [[Release]]
-- [[PR & Branch Strategy]]
-- [[Troubleshooting]]
-- [[Decision Log]]
+## 🏗️ 프로젝트 구조
+- 🧩 [[Architecture]]
+- 🧭 [[Routing]]
+- 🔄 [[State & Data Fetching]]
+
+---
+
+## 🎨 UI · 디자인 시스템
+- 🧱 [[Design System]]
+- 🧵 [[Vanilla Extract Guide]]
+- 🧷 [[Component Conventions]]
+- 📚 [[Storybook]]
+
+---
+
+## 🧠 기능 · 도메인
+- 🔑 [[Auth (Kakao)]]
+- 📝 [[Wrong Note]]
+- 📊 [[Graph & Analytics]]
+
+---
+
+## ⚙️ 운영 · 프로세스
+- 🤖 [[CI/CD]]
+- 🧾 [[Release]]
+- 🔀 [[PR & Branch Strategy]]
+  - 🧾 [[Commit Convention]]
+  - 🧱 [[Coding Convention]]
+- 🧯 [[Troubleshooting]]
+- 🧷 [[Decision Log]]
