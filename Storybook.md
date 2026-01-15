@@ -1,0 +1,1 @@
+[링크링크..](https://6958ed998a70eb8f766fada4-yclvlnzvvg.chromatic.com/?path=/story/foundations-logo--logo)
