@@ -40,3 +40,9 @@
   - 🧱 [[Coding Convention]]
 - 🧯 [[Troubleshooting]]
 - 🧷 [[Decision Log]]
+
+---
+
+## 📝DOCS
+- 🧾 [[PR 템플릿]]
+- 🧾 [[ISSUE 템플릿]]
