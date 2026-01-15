@@ -12,7 +12,7 @@
 
 | [<img src="https://github.com/Dubabbi.png" width="200px">](https://github.com/Dubabbi) | [<img src="https://github.com/kimkimjunjun.png" width="200px">](https://github.com/kimkimjunjun) |
 |:---:|:---:|
-| [윤소은/밥비](https://github.com/Dubabbi)   | [김준휘/빙빙](https://github.com/kimkimjunjun)   | 
+| [윤소은(밥비)](https://github.com/Dubabbi)   | [김준휘(빙빙)](https://github.com/kimkimjunjun)   | 
 
 
 
