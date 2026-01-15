@@ -4,7 +4,6 @@
 
 ## 🏁 시작하기
 - 🏠 [[Home]]
-- 🚀 [[Onboarding]]
 - 🔐 [[Environment]]
 - 🧰 [[Tech Stack]]
 
