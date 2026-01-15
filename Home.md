@@ -16,13 +16,74 @@
 
 
 
-## ㅇㅇ
+## 🧭 Navigation
+
+아래는 프로젝트 문서를 빠르게 찾기 위한 내비게이션입니다. 섹션을 펼쳐서 필요한 위키 페이지로 바로 이동할 수 있어요.
+
+---
+
+<details>
+  <summary><h3>🏁 시작하기</h3></summary>
+
+프로젝트를 처음 세팅하고 실행하기 위한 문서 모음입니다. 로컬 실행, 환경 변수, 기본 스크립트 등을 여기서 확인합니다.
+
+- 🏠 [[Home]]
+- 🚀 [[Onboarding]]
+- 🔐 [[Environment]]
+- 🧰 [[Scripts]]
+
+</details>
 
 
 <details>
-  <summary><h3>ㅇㅇ</h3></summary>
+  <summary><h3>🏗️ 프로젝트 구조</h3></summary>
 
-ㅇㄹ
+폴더 구조와 라우팅 방식, 데이터/상태를 관리하는 기본 규칙을 정리합니다. 기능을 추가하거나 파일을 배치할 때 참고합니다.
+
+- 🧩 [[Architecture]]
+- 🧭 [[Routing]]
+- 🔄 [[State & Data Fetching]]
+
+</details>
+
+
+<details>
+  <summary><h3>🎨 UI · 디자인 시스템</h3></summary>
+
+디자인 토큰, 스타일 가이드, 공통 컴포넌트 규칙과 Storybook 사용법을 모아둡니다. UI를 만들거나 수정할 때 이 섹션을 우선 확인합니다.
+
+- 🧱 [[Design System]]
+- 🧵 [[Vanilla Extract Guide]]
+- 🧷 [[Component Conventions]]
+- 📚 [[Storybook]]
+
+</details>
+
+
+<details>
+  <summary><h3>🧠 기능 · 도메인</h3></summary>
+
+서비스 핵심 기능 단위로 흐름과 구현 메모를 정리합니다. 인증/오답/그래프처럼 도메인별로 빠르게 찾아볼 수 있어요.
+
+- 🔑 [[Auth (Kakao)]]
+- 📝 [[Wrong Note]]
+- 📊 [[Graph & Analytics]]
+
+</details>
+
+
+<details>
+  <summary><h3>⚙️ 운영 · 프로세스</h3></summary>
+
+협업 규칙, 배포/릴리즈, CI/CD, 트러블슈팅 등을 모아둡니다. PR을 올리거나 운영 이슈를 대응할 때 참고합니다.
+
+- 🤖 [[CI/CD]]
+- 🧾 [[Release]]
+- 🔀 [[PR & Branch Strategy]]
+  - 🧾 [[Commit Convention]]
+  - 🧱 [[Coding Convention]]
+- 🧯 [[Troubleshooting]]
+- 🧷 [[Decision Log]]
 
 </details>
 
