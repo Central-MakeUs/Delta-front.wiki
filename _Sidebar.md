@@ -6,7 +6,7 @@
 - 🏠 [[Home]]
 - 🚀 [[Onboarding]]
 - 🔐 [[Environment]]
-- 🧰 [[Scripts]]
+- 🧰 [[Tech Stack]]
 
 ---
 
