@@ -1,5 +1,3 @@
-# Commit Convention
-
 우리 레포는 `commitlint`로 커밋 메시지를 검사하며 Conventional Commits 규칙을 기반으로 합니다.
 
 현재 설정:
