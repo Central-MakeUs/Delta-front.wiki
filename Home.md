@@ -15,12 +15,12 @@
 | [윤소은(밥비)](https://github.com/Dubabbi)   | [김준휘(빙빙)](https://github.com/kimkimjunjun)   | 
 
 
+---
 
 ## 🧭 Navigation
 
 아래는 프로젝트 문서를 빠르게 찾기 위한 내비게이션입니다. 섹션을 펼쳐서 필요한 위키 페이지로 바로 이동할 수 있어요.
 
----
 
 <details>
   <summary><h3>🏁 시작하기</h3></summary>
