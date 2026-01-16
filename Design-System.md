@@ -132,8 +132,7 @@ export const card = style([
 
 ## 🔗 관련 문서
 
-* 📚 [[Vanilla Extract Guide]]
-* 🧷 [[Component Conventions]]
+* 🧷 [[Coding Convention]]
 * 🎨 [[Tech Stack]] > “우리가 Vanilla Extract를 사용하는 이유”
 
 
