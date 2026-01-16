@@ -1,8 +1,12 @@
-[링크링크..](https://6958ed998a70eb8f766fada4-yclvlnzvvg.chromatic.com/?path=/story/foundations-logo--logo)
-
-
 > 세모(Delta-front) 디자인 시스템/컴포넌트를 **문서화 + 검증**하기 위해 Storybook을 사용합니다.  
 > 모든 스토리는 **Autodocs 기반**으로 작성하며, “재사용 가능한 API + 유지보수 가능한 문서”를 목표로 합니다.
+
+<br />
+
+[<img width="40%" alt="image" src="https://github.com/user-attachments/assets/ca880eda-ad38-446c-acd1-84a81f735a65" />](https://6958ed998a70eb8f766fada4-yclvlnzvvg.chromatic.com/?path=/story/foundations-logo--logo)
+
+<br />
+
 
 ---
 
