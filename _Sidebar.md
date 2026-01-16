@@ -7,7 +7,7 @@
 - 🧰 [[Tech Stack]]
   - 🧁 [[Vanila Extract를 사용하는 이유]]
   - ⚙️ [[ReactCompiler를 도입한 이유]]
-  - 📚 [[Storybook을 사용하기로 결정한 이유]]
+  - 📚 [[Storybook을 사용하는 이유]]
 
 ### 🏗️ 프로젝트 구조
 - 🧩 [[Architecture]]
