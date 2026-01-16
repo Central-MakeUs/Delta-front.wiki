@@ -133,6 +133,6 @@ export const card = style([
 ## 🔗 관련 문서
 
 * 🧷 [[Coding Convention]]
-* 🎨 [[Tech Stack]] > “우리가 Vanilla Extract를 사용하는 이유”
+* 🎨 [[Tech Stack]] > [[Vanila Extract를 사용하는 이유]]
 
 
