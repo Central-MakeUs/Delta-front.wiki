@@ -17,8 +17,6 @@
 
 ### 🎨 UI · 디자인 시스템
 - 🧱 [[Design System]]
-- 🧵 [[Vanilla Extract Guide]]
-- 🧷 [[Component Conventions]]
 - 📚 [[Storybook]]
 
 
