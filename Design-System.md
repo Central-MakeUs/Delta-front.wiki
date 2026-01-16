@@ -30,7 +30,7 @@
 현재 contract는 아래 그룹을 포함합니다.
 
 - **Color**
-  - main(50~900), grayscale(0~1000), overDim(40)
+  - `main(50~900)`, `grayscale(0~1000)`, `overDim(40)`
   - success/warning/error
   - login(kakao/bgGradient)
   - etc(crown/myGradient/wrongCardGradient)
