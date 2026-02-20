@@ -21,7 +21,7 @@
 
 
 ### 🧠 기능 · 도메인
-- 🔑 [[Auth (Kakao)]]
+- 🔑 [[Auth (Kakao, Apple)]]
 - 📝 [[Wrong Note]]
 - 📊 [[Graph & Analytics]]
 
