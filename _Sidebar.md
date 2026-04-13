@@ -32,7 +32,6 @@
   - 🧾 [[Commit Convention]]
   - 🧱 [[Coding Convention]]
 - 🧯 [[Troubleshooting]]
-- 🧷 [[Decision Log]]
 
 ### 📝DOCS
 - 🧾 [[PR 템플릿]]
